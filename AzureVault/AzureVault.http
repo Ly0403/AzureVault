@@ -1,0 +1,6 @@
+@AzureVault_HostAddress = http://localhost:5145
+
+GET {{AzureVault_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
